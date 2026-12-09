@@ -37,7 +37,7 @@ function App() {
             )}
             {joke && (
                 <p>
-                    {joke.joke}
+                    {joke.joke ? joke.joke : `${joke.setup} - ${joke.punchline}`}
                 </p>
             )}
         </div>
