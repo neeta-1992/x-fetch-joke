@@ -8,7 +8,7 @@ function App() {
     const fetchJoke = async () => {
         setLoading(true)
         try {
-            const { data } = await axios.get('https://official-joke-api.appspot.com/random_joke')
+            const { data } = await axios.get('https://v2.jokeapi.dev/joke/Any?type=single')
             setJoke(data)
             setError(null);
         } catch (error) {
